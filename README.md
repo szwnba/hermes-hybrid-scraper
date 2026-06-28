@@ -1,9 +1,22 @@
-# Hermes Hybrid Web Scraper
+# Hermes Agent Skills
 
-> 混合策略网页采集 + 进化型知识库工具
-> **Crawl4AI + Playwright + Tavily**
+> Hermes Agent 技能集合 — 采集、任务管理、知识库分析
+> **Crawl4AI + Playwright + Tavily + Todoist API**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+## 📦 包含的 Skills
+
+| Skill | 说明 | 路径 |
+|-------|------|------|
+| **hybrid-web-scraper** | 混合策略网页采集 + 进化型知识库 | 根目录 (`SKILL.md`) |
+| **todoist** | Todoist 任务管理 API 集成 | `skills/todoist/` |
+
+## 🔧 工具脚本
+
+| 脚本 | 说明 | 路径 |
+|------|------|------|
+| **cron_matcher_v3.py** | Todoist 任务 × 知识库智能匹配（定时任务用） | `scripts/cron_matcher_v3.py` |
 
 ## ✨ 特性
 
